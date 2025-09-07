@@ -1,12 +1,58 @@
-# React + Vite
+Full Stack Project - Spring Boot + React (Vite)
+📖 Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a full stack web application built using:
 
-Currently, two official plugins are available:
+Backend: Java Spring Boot with JDBC
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Frontend: React (Vite) + HTML + CSS
 
-## Expanding the ESLint configuration
+Database: MySQL (or your DB)
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+▶️ How to Run
+Backend (Spring Boot)
+
+Go to the backend folder
+
+Configure your database in application.properties
+
+Run:
+
+mvn spring-boot:run
+
+
+Runs on: http://localhost:8080
+
+Frontend (React + Vite)
+
+Go to the frontend folder
+
+Install dependencies:
+
+npm install
+
+
+Start frontend:
+
+npm run dev
+
+
+Runs on: http://localhost:5173
+
+🛠 Tech Stack
+
+Java, Spring Boot, JDBC
+
+React (Vite), HTML, CSS
+
+MySQL
+
+✨ Features
+
+CRUD operations
+
+REST APIs with Spring Boot
+
+Responsive frontend with React
+
+Database connectivity with JDBC
