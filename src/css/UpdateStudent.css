@@ -1,0 +1,105 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Container styling */
+.update-container {
+    background: url("/background.jpg") no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.update-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    /* Dark overlay */
+    z-index: -1;
+}
+
+/* Heading */
+.update-heading {
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+    color: #ff7f50;
+}
+
+/* Form styling */
+.update-form {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Label styling */
+.update-label {
+    margin: 10px 0 5px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input field styling */
+.update-input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.update-input:focus {
+    border-color: #ff7f50;
+}
+
+/* Button styling */
+.update-button {
+    padding: 12px;
+    background-color: #ff7f50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.update-button:hover {
+    background-color: #ff6347;
+    transform: scale(1.05);
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 600px) {
+    .update-container {
+        padding: 10px;
+    }
+
+    .update-form {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .update-heading {
+        font-size: 24px;
+    }
+}
